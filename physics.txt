@@ -1,0 +1,120 @@
+1. What is the SI unit of force?
+A. Joule
+B. Newton
+C. Watt
+D. Pascal
+B
+2. What is the speed of light in vacuum?
+A. 3x10^8 m/s
+B. 3x10^6 m/s
+C. 1.5x10^8 m/s
+D. 3x10^5 m/s
+A
+3. Which law states that every action has an equal and opposite reaction?
+A. First Law
+B. Second Law
+C. Third Law
+D. Law of Gravity
+C
+4. What is the SI unit of electric current?
+A. Volt
+B. Ohm
+C. Coulomb
+D. Ampere
+D
+5. Which lens is used to correct myopia (nearsightedness)?
+A. Convex
+B. Concave
+C. Cylindrical
+D. Bifocal
+B
+6. What is the escape velocity on Earth approximately?
+A. 9.8 km/s
+B. 11.2 km/s
+C. 7.9 km/s
+D. 15.0 km/s
+B
+7. Which phenomenon causes the twinkling of stars?
+A. Reflection
+B. Dispersion
+C. Atmospheric refraction
+D. Scattering
+C
+8. What is the SI unit of magnetic flux?
+A. Tesla
+B. Weber
+C. Henry
+D. Gauss
+B
+9. Which electromagnetic wave has the shortest wavelength?
+A. X-rays
+B. Ultraviolet
+C. Gamma rays
+D. Microwaves
+C
+10. What is the dimensional formula of work?
+A. [MLT^-2]
+B. [ML^2T^-2]
+C. [ML^2T^-3]
+D. [MT^-2]
+B
+11. At what temperature are Celsius and Fahrenheit scales equal?
+A. -40 degrees
+B. 0 degrees
+C. 32 degrees
+D. -273 degrees
+A
+12. Which device converts mechanical energy into electrical energy?
+A. Motor
+B. Dynamo
+C. Transformer
+D. Rectifier
+B
+13. What is the refractive index of a diamond approximately?
+A. 1.33
+B. 1.50
+C. 2.42
+D. 1.75
+C
+14. Sound waves in air are which type of waves?
+A. Transverse
+B. Longitudinal
+C. Electromagnetic
+D. Stationary
+B
+15. What happens to the resistance of a semiconductor when temperature increases?
+A. Increases
+B. Decreases
+C. Remains same
+D. Becomes zero
+B
+16. Which law gives the direction of induced current?
+A. Ohm's Law
+B. Lenz's Law
+C. Ampere's Law
+D. Gauss's Law
+B
+17. What is the SI unit of power of a lens?
+A. Watt
+B. Dioptre
+C. Lumen
+D. Lux
+B
+18. Which color of light deviates the most when passing through a prism?
+A. Red
+B. Yellow
+C. Green
+D. Violet
+D
+19. What is the value of acceleration due to gravity at the center of the Earth?
+A. 9.8 m/s^2
+B. Infinity
+C. Zero
+D. 4.9 m/s^2
+C
+20. Which particle has no electric charge?
+A. Proton
+B. Electron
+C. Neutron
+D. Positron
+C

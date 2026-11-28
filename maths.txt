@@ -1,0 +1,120 @@
+1. What is the derivative of x^2 with respect to x?
+A. x
+B. 2x
+C. x^2
+D. 2
+B
+2. What is the value of sin(90 degrees)?
+A. 0
+B. 0.5
+C. 1
+D. -1
+C
+3. What is the square root of 144?
+A. 10
+B. 11
+C. 12
+D. 14
+C
+4. Which number is the only even prime number?
+A. 2
+B. 4
+C. 6
+D. 8
+A
+5. What is the sum of interior angles in a triangle?
+A. 90 deg
+B. 180 deg
+C. 270 deg
+D. 360 deg
+B
+6. What is the integral of 1/x with respect to x?
+A. x^2
+B. log|x| + C
+C. -1/x^2 + C
+D. e^x + C
+B
+7. What is the value of log10(1000)?
+A. 2
+B. 3
+C. 4
+D. 10
+B
+8. If a matrix has 3 rows and 4 columns, what is its order?
+A. 4x3
+B. 3x4
+C. 12x1
+D. 7x1
+B
+9. What is the value of 0! (zero factorial)?
+A. 0
+B. 1
+C. Undefined
+D. Infinity
+B
+10. What is the slope of the line y = 5x + 3?
+A. 3
+B. 5
+C. -5
+D. 1/5
+B
+11. What is the probability of getting a head when tossing a fair coin?
+A. 0.25
+B. 0.5
+C. 0.75
+D. 1
+B
+12. What is the determinant of an identity matrix of order 3?
+A. 0
+B. 3
+C. 1
+D. -1
+C
+13. What is the value of cos(0 degrees)?
+A. 0
+B. 1
+C. -1
+D. 0.5
+B
+14. How many diagonals does a regular hexagon have?
+A. 6
+B. 8
+C. 9
+D. 12
+C
+15. What is the limit of (sin x)/x as x approaches 0?
+A. 0
+B. Infinity
+C. 1
+D. -1
+C
+16. If A and B are mutually exclusive events, what is P(A and B)?
+A. 1
+B. 0.5
+C. 0
+D. P(A) + P(B)
+C
+17. What is the distance between points (0, 0) and (3, 4)?
+A. 5
+B. 7
+C. 1
+D. 25
+A
+18. What is the derivative of e^(2x) with respect to x?
+A. e^(2x)
+B. 2e^(2x)
+C. 2e^x
+D. e^x
+B
+19. Which conic section has eccentricity equal to 1?
+A. Circle
+B. Ellipse
+C. Parabola
+D. Hyperbola
+C
+20. What is the sum of the first 10 natural numbers?
+A. 45
+B. 50
+C. 55
+D. 60
+C

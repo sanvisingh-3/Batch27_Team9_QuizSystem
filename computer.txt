@@ -1,0 +1,120 @@
+1. Which data type stores a single character in C?
+A. int
+B. char
+C. float
+D. double
+B
+2. Which loop runs at least once before checking the condition?
+A. for
+B. while
+C. do-while
+D. if
+C
+3. What is the format specifier for printing a float value?
+A. %d
+B. %c
+C. %s
+D. %f
+D
+4. Which operator gives the memory address of a variable?
+A. &
+B. *
+C. #
+D. @
+A
+5. What is the index of the first element in a C array?
+A. 1
+B. -1
+C. 0
+D. 10
+C
+6. Which header file is required for using malloc() in C?
+A. stdio.h
+B. stdlib.h
+C. string.h
+D. math.h
+B
+7. What is the size of an int data type on a typical 64-bit compiler?
+A. 1 byte
+B. 2 bytes
+C. 4 bytes
+D. 8 bytes
+C
+8. Which keyword is used to exit a loop immediately in C?
+A. continue
+B. exit
+C. break
+D. return
+C
+9. What does EOF stand for in C file handling?
+A. End Of Function
+B. End Of File
+C. Error On File
+D. Execute On File
+B
+10. Which function is used to open a file in C?
+A. open()
+B. fileopen()
+C. fopen()
+D. fread()
+C
+11. What is the default return type of a function in C if not specified?
+A. void
+B. int
+C. float
+D. char
+B
+12. Which symbol is used to terminate a statement in C?
+A. :
+B. .
+C. ;
+D. ,
+C
+13. Which operator is used to access structure members through a pointer?
+A. .
+B. ->
+C. &
+D. *
+B
+14. What will fopen() return if a file fails to open?
+A. 0
+B. -1
+C. NULL
+D. EOF
+C
+15. Which storage class retains a variable's value between function calls?
+A. auto
+B. register
+C. static
+D. extern
+C
+16. Which function finds the length of a string in C?
+A. size()
+B. strlen()
+C. length()
+D. strsize()
+B
+17. What is the base of the hexadecimal number system?
+A. 2
+B. 8
+C. 10
+D. 16
+D
+18. Which mode opens a file for writing and overwrites existing content?
+A. "r"
+B. "a"
+C. "w"
+D. "r+"
+C
+19. Which operator has the highest precedence in C?
+A. +
+B. *
+C. ()
+D. =
+C
+20. What character marks the end of every string in C?
+A. \n
+B. \t
+C. \0
+D. \r
+C

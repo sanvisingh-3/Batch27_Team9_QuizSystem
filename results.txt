@@ -1,0 +1,3 @@
+Name: Riya | Subject: Physics | Attempted: 5 | Score: 5.00 / 5.00 | Percentage: 100.00%
+Name: Jai | Subject: Computer | Attempted: 5 | Score: 2.50 / 5.00 | Percentage: 50.00%
+Name: Samarth | Subject: Maths | Attempted: 5 | Score: 0.00 / 5.00 | Percentage: 0.00%
